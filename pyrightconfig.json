@@ -1,0 +1,6 @@
+{
+  "include": ["src"],
+  "extraPaths": [
+    "/opt/ros/humble/local/lib/python3.10/dist-packages"
+  ]
+}

@@ -1,0 +1,3 @@
+[console_scripts]
+echo_pose = robot_uart.uart_node:main
+

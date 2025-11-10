@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/robot_uart/robot_uart.egg-info
+writing ../../build/robot_uart/robot_uart.egg-info/PKG-INFO
+writing dependency_links to ../../build/robot_uart/robot_uart.egg-info/dependency_links.txt
+writing entry points to ../../build/robot_uart/robot_uart.egg-info/entry_points.txt
+writing requirements to ../../build/robot_uart/robot_uart.egg-info/requires.txt
+writing top-level names to ../../build/robot_uart/robot_uart.egg-info/top_level.txt
+writing manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+reading manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+writing manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /ros2_ws/build/robot_uart/build
+creating /ros2_ws/build/robot_uart/build/lib
+creating /ros2_ws/build/robot_uart/build/lib/robot_uart
+copying robot_uart/kinematics.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+copying robot_uart/__init__.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+copying robot_uart/uart_node.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+running install
+running install_lib
+creating /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+copying /ros2_ws/build/robot_uart/build/lib/robot_uart/kinematics.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+copying /ros2_ws/build/robot_uart/build/lib/robot_uart/__init__.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+copying /ros2_ws/build/robot_uart/build/lib/robot_uart/uart_node.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/kinematics.py to kinematics.cpython-310.pyc
+byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/__init__.py to __init__.cpython-310.pyc
+byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/uart_node.py to uart_node.cpython-310.pyc
+running install_data
+creating /ros2_ws/install/robot_uart/share/ament_index
+creating /ros2_ws/install/robot_uart/share/ament_index/resource_index
+creating /ros2_ws/install/robot_uart/share/ament_index/resource_index/packages
+copying resource/robot_uart -> /ros2_ws/install/robot_uart/share/ament_index/resource_index/packages
+copying package.xml -> /ros2_ws/install/robot_uart/share/robot_uart
+running install_egg_info
+Copying ../../build/robot_uart/robot_uart.egg-info to /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/ros2_ws/build/robot_uart/install.log'

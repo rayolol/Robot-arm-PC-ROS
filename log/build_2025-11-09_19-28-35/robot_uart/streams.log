@@ -1,0 +1,21 @@
+[0.530s] Invoking command in '/ros2_ws/src/robot_uart': PYTHONPATH=/ros2_ws/build/robot_uart/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/robot_uart/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_uart build --build-base /ros2_ws/build/robot_uart/build install --record /ros2_ws/build/robot_uart/install.log --single-version-externally-managed install_data
+[0.710s] running egg_info
+[0.711s] writing ../../build/robot_uart/robot_uart.egg-info/PKG-INFO
+[0.711s] writing dependency_links to ../../build/robot_uart/robot_uart.egg-info/dependency_links.txt
+[0.711s] writing entry points to ../../build/robot_uart/robot_uart.egg-info/entry_points.txt
+[0.712s] writing requirements to ../../build/robot_uart/robot_uart.egg-info/requires.txt
+[0.712s] writing top-level names to ../../build/robot_uart/robot_uart.egg-info/top_level.txt
+[0.714s] reading manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+[0.715s] writing manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+[0.716s] running build
+[0.716s] running build_py
+[0.716s] running install
+[0.718s] running install_lib
+[0.718s] running install_data
+[0.719s] running install_egg_info
+[0.719s] removing '/ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart-0.0.0-py3.10.egg-info' (and everything under it)
+[0.720s] Copying ../../build/robot_uart/robot_uart.egg-info to /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart-0.0.0-py3.10.egg-info
+[0.734s] running install_scripts
+[0.754s] Installing echo_pose script to /ros2_ws/install/robot_uart/lib/robot_uart
+[0.756s] writing list of installed files to '/ros2_ws/build/robot_uart/install.log'
+[0.771s] Invoked command in '/ros2_ws/src/robot_uart' returned '0': PYTHONPATH=/ros2_ws/build/robot_uart/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/robot_uart/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_uart build --build-base /ros2_ws/build/robot_uart/build install --record /ros2_ws/build/robot_uart/install.log --single-version-externally-managed install_data

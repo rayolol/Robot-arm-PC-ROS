@@ -1,0 +1,39 @@
+[0.579s] Invoking command in '/ros2_ws/src/robot_uart': PYTHONPATH=/ros2_ws/build/robot_uart/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/robot_uart/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_uart build --build-base /ros2_ws/build/robot_uart/build install --record /ros2_ws/build/robot_uart/install.log --single-version-externally-managed install_data
+[0.832s] running egg_info
+[0.835s] creating ../../build/robot_uart/robot_uart.egg-info
+[0.839s] writing ../../build/robot_uart/robot_uart.egg-info/PKG-INFO
+[0.842s] writing dependency_links to ../../build/robot_uart/robot_uart.egg-info/dependency_links.txt
+[0.846s] writing entry points to ../../build/robot_uart/robot_uart.egg-info/entry_points.txt
+[0.848s] writing requirements to ../../build/robot_uart/robot_uart.egg-info/requires.txt
+[0.849s] writing top-level names to ../../build/robot_uart/robot_uart.egg-info/top_level.txt
+[0.851s] writing manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+[0.854s] reading manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+[0.856s] writing manifest file '../../build/robot_uart/robot_uart.egg-info/SOURCES.txt'
+[0.856s] running build
+[0.856s] running build_py
+[0.857s] creating /ros2_ws/build/robot_uart/build
+[0.857s] creating /ros2_ws/build/robot_uart/build/lib
+[0.857s] creating /ros2_ws/build/robot_uart/build/lib/robot_uart
+[0.858s] copying robot_uart/kinematics.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+[0.859s] copying robot_uart/__init__.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+[0.859s] copying robot_uart/uart_node.py -> /ros2_ws/build/robot_uart/build/lib/robot_uart
+[0.861s] running install
+[0.861s] running install_lib
+[0.862s] creating /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+[0.863s] copying /ros2_ws/build/robot_uart/build/lib/robot_uart/kinematics.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+[0.864s] copying /ros2_ws/build/robot_uart/build/lib/robot_uart/__init__.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+[0.865s] copying /ros2_ws/build/robot_uart/build/lib/robot_uart/uart_node.py -> /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart
+[0.866s] byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/kinematics.py to kinematics.cpython-310.pyc
+[0.867s] byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/__init__.py to __init__.cpython-310.pyc
+[0.868s] byte-compiling /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart/uart_node.py to uart_node.cpython-310.pyc
+[0.869s] running install_data
+[0.870s] creating /ros2_ws/install/robot_uart/share/ament_index
+[0.870s] creating /ros2_ws/install/robot_uart/share/ament_index/resource_index
+[0.870s] creating /ros2_ws/install/robot_uart/share/ament_index/resource_index/packages
+[0.871s] copying resource/robot_uart -> /ros2_ws/install/robot_uart/share/ament_index/resource_index/packages
+[0.871s] copying package.xml -> /ros2_ws/install/robot_uart/share/robot_uart
+[0.873s] running install_egg_info
+[0.874s] Copying ../../build/robot_uart/robot_uart.egg-info to /ros2_ws/install/robot_uart/lib/python3.10/site-packages/robot_uart-0.0.0-py3.10.egg-info
+[0.880s] running install_scripts
+[0.902s] writing list of installed files to '/ros2_ws/build/robot_uart/install.log'
+[0.920s] Invoked command in '/ros2_ws/src/robot_uart' returned '0': PYTHONPATH=/ros2_ws/build/robot_uart/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ros2_ws/install/robot_uart/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_uart build --build-base /ros2_ws/build/robot_uart/build install --record /ros2_ws/build/robot_uart/install.log --single-version-externally-managed install_data
